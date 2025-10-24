@@ -1,6 +1,6 @@
 :root{
-    --primary-color:#2b5876;
-    --secondary-color:#4e4376;
+    --primary-color:#4992c3;
+    --secondary-color:#d72d5b;
     --weak-color:#fc8181;
     --medium-color:#fbd38d;
     --strong-color:#68d391;
@@ -239,4 +239,5 @@ button:active{
     option label{
         font-size: 0.9rem;
     }
+
 }
